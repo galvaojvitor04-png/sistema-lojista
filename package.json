@@ -1,0 +1,12 @@
+{
+  "name": "lojistapro",
+  "version": "1.0.0",
+  "description": "Sistema completo de Gestão, PDV, Estoque e Vendas para Lojistas",
+  "main": "LojistaPRO.js",
+  "scripts": {
+    "start": "node LojistaPRO.js"
+  },
+  "keywords": ["pdv", "varejo", "lojistas", "estoque", "vendas"],
+  "author": "Antigravity",
+  "license": "MIT"
+}
